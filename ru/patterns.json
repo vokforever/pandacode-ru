@@ -40,5 +40,7 @@
   "Changes, {0} changed files",
   "Design, {0} boards",
   "Wakes in {0} min",
-  "in {0} min"
+  "in {0} min",
+  "Changes to {0}",
+  "Collapse {0}"
 ]
