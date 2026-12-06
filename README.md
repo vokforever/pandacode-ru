@@ -6,7 +6,7 @@
 
 > Статус: рабочий прототип. Словарь — первый проход (машинный перевод из
 > upstream-ветки i18n), ему нужна вычитка носителем. Сборка AppImage требует
-> Node.js 22, Rust и Linux-зависимостей Tauri; сам переводчик от них не зависит.
+> Node.js 22, Rust, Linux-зависимостей Tauri и OpenBLAS (`libopenblas-dev` / `openblas`); сам переводчик от них не зависит.
 
 ![PandaCode RU на 1280×672](docs/screenshots/pandacode-ru-1280x672.png)
 
@@ -33,7 +33,7 @@ fallback: пакет можно обновлять порциями, не лом
 ## Сборка
 
 ```sh
-# зависимости: node 22, npm, rust, tauri-зависимости Linux
+# зависимости: node 22, npm, rust, tauri-зависимости Linux, openblas
 ./scripts/build-ru.sh v0.3.173
 ```
 
