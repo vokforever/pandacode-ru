@@ -1,0 +1,12 @@
+{
+  "name": "pandacode-ru",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Russian language pack and build overlay for PandaCode",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/translate.test.mjs",
+    "test:dom": "bash tests/dom-smoke.sh",
+    "inject": "node src/inject.mjs"
+  }
+}
