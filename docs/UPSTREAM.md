@@ -1,5 +1,11 @@
 # Как отправить наработки автору PandaCode
 
+Уже создано:
+
+- окно 14″: issue [#652](https://github.com/aicodeking/pandacode/issues/652), PR [#654](https://github.com/aicodeking/pandacode/pull/654);
+- русификация отдельным каталогом: issue [#653](https://github.com/aicodeking/pandacode/issues/653);
+- пакет: [vokforever/pandacode-ru](https://github.com/vokforever/pandacode-ru), релиз [ru-v0.3.175](https://github.com/vokforever/pandacode-ru/releases/tag/ru-v0.3.175).
+
 Автор: [aicodeking/pandacode](https://github.com/aicodeking/pandacode).
 Ваш GitHub-аккаунт: [vokforever](https://github.com/vokforever) (в Chromium вы
 в него уже вошли). `gh` CLI и SSH-ключ GitHub на этой машине не настроены,
