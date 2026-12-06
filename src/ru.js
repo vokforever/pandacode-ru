@@ -29,7 +29,7 @@
   const SKIP_SELECTOR = [
     'pre', 'code', 'kbd', 'samp', 'textarea', 'select', 'option',
     'script', 'style', 'noscript',
-    '#transcript', '.transcript', '.message', '.markdown', '.md',
+    '.message', '.markdown', '.md',
     '.terminal', '.xterm', '.diff', '.code-block',
     '.task-title', '.task-name', '.project-name', '.session-title',
     '.thread-title', '.message-text', '.prompt-text',

@@ -175,7 +175,8 @@
     "Use light": "Использовать светлую",
     "Comfortable": "Удобно",
     "Wide": "Широко",
-    "Built in": "Встроено"
+    "Built in": "Встроено",
+    "Start a task": "Начать задачу"
   },
   "backend": {
     "Could not read the file.": "Не удалось прочитать файл.",

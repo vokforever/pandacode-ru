@@ -31,7 +31,7 @@ fs.writeFileSync(process.argv[3], `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Settings</title></head><body>
 <button id="b1" title="New task" aria-label="New task">New task</button>
 <input id="i1" placeholder="Search">
-<div id="transcript"><p>New task</p></div>
+<div class="message"><p>New task</p></div>
 <pre id="code">New task</pre>
 <div id="dynamic">Remove foo?</div>
 <div id="user">Мой проект</div>
